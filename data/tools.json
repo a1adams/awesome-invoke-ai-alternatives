@@ -1,7 +1,7 @@
 {
   "keyword": "invoke ai alternatives",
   "title": "InvokeAI alternatives for local editing and hosted production",
-  "lastChecked": "2026-11-16",
+  "lastChecked": "2026-11-23",
   "capabilityChecks": [
     {
       "key": "selfHostedRuntime",
@@ -48,11 +48,11 @@
         "imageTools": true
       },
       "live": {
-        "stars": 29106,
-        "lastPush": "2026-11-16T08:32:37Z",
+        "stars": 29147,
+        "lastPush": "2026-11-23T09:16:47Z",
         "latestRelease": "v6.14.4",
         "latestReleaseDate": "2026-11-03",
-        "checkedAt": "2026-11-16"
+        "checkedAt": "2026-11-23"
       }
     },
     {
@@ -82,11 +82,11 @@
         "imageTools": true
       },
       "live": {
-        "stars": 147158,
-        "lastPush": "2026-11-16T07:16:01Z",
-        "latestRelease": "v0.45.0",
-        "latestReleaseDate": "2026-11-10",
-        "checkedAt": "2026-11-16"
+        "stars": 148272,
+        "lastPush": "2026-11-23T18:18:19Z",
+        "latestRelease": "v0.46.0",
+        "latestReleaseDate": "2026-11-18",
+        "checkedAt": "2026-11-23"
       }
     },
     {
